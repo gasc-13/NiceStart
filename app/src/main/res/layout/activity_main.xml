@@ -60,19 +60,31 @@
 
     <com.google.android.material.textfield.TextInputLayout
         android:id="@+id/til3"
-        android:layout_width="250dp"
+        android:layout_width="0dp"
         android:layout_height="wrap_content"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="@id/guideline3"
+        app:layout_constraintStart_toStartOf="@id/guideline2"
         app:layout_constraintTop_toBottomOf="@id/til2">
 
         <Button
             android:id="@+id/login"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:alpha="0.5"
-            android:backgroundTint="@color/white"
-            android:hint="Log in">
+            android:hint="Log in"
+            style="@style/mybutton">
+        </Button>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/til4"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="@id/guideline3"
+        app:layout_constraintStart_toStartOf="@id/guideline2"
+        app:layout_constraintTop_toBottomOf="@id/til3">
+
+        <Button
+            android:id="@+id/signup"
+            android:hint="Sign up"
+            style="@style/mybutton">
         </Button>
     </com.google.android.material.textfield.TextInputLayout>
 
