@@ -6,7 +6,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@drawable/gradient"
-    tools:context=".MainActivity">
+    tools:context=".Login">
 
     <ImageView
         android:id="@+id/logo"
@@ -58,35 +58,36 @@
         </EditText>
     </com.google.android.material.textfield.TextInputLayout>
 
-    <com.google.android.material.textfield.TextInputLayout
-        android:id="@+id/til3"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        app:layout_constraintEnd_toEndOf="@id/guideline3"
-        app:layout_constraintStart_toStartOf="@id/guideline2"
-        app:layout_constraintTop_toBottomOf="@id/til2">
+
+
+
+
 
         <Button
             android:id="@+id/login"
-            android:hint="Log in"
-            style="@style/mybutton">
+            android:text="Log in"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/azul"
+            app:layout_constraintTop_toBottomOf="@id/til2"
+            app:layout_constraintStart_toStartOf="@id/guideline2"
+            app:layout_constraintEnd_toEndOf="@id/guideline3">
         </Button>
-    </com.google.android.material.textfield.TextInputLayout>
 
-    <com.google.android.material.textfield.TextInputLayout
-        android:id="@+id/til4"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        app:layout_constraintEnd_toEndOf="@id/guideline3"
-        app:layout_constraintStart_toStartOf="@id/guideline2"
-        app:layout_constraintTop_toBottomOf="@id/til3">
+
 
         <Button
             android:id="@+id/signup"
-            android:hint="Sign up"
-            style="@style/mybutton">
+            android:text="Sign up"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:onClick="openSignup"
+            android:backgroundTint="@color/azul"
+            app:layout_constraintEnd_toEndOf="@id/guideline3"
+            app:layout_constraintStart_toStartOf="@id/guideline2"
+            app:layout_constraintTop_toBottomOf="@id/login">
         </Button>
-    </com.google.android.material.textfield.TextInputLayout>
+
 
 
     <androidx.constraintlayout.widget.Guideline
