@@ -31,5 +31,7 @@ class Login : AppCompatActivity() {
         val intent = Intent(this@Login, SignupActivity::class.java)
         startActivity(intent)
     }
+
+
 }
 
