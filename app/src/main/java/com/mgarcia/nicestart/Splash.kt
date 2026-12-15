@@ -28,7 +28,7 @@ class Splash : AppCompatActivity() {
 
         val logosplash: ImageView? = findViewById(R.id.logosplash)
         logosplash?.let {
-            val myanim: Animation = AnimationUtils.loadAnimation(this, R.anim.shake)
+            val myanim: Animation = AnimationUtils.loadAnimation(this, R.anim.fading)
             it.startAnimation(myanim)
         }
 
